@@ -17,8 +17,8 @@ I build web apps from front to back, and I like setting up how they get deployed
 | [DanaBareng](https://dana-bareng.mongsky.tech) | Fund transparency platform for a youth organisation | Next.js, Hono, PostgreSQL |
 | [Invoice App](https://github.com/Mongsky04/INVOICE-APP) | Multi-step invoice and shipping receipt generator | Next.js, Go Fiber, PostgreSQL, Docker |
 | [Intern Attendance](https://github.com/Mongsky04/absensi-magang) | Selfie check-in/out, absence reports and an admin panel | React, Express, MongoDB |
-| [iNsight](https://insight-app-psi.vercel.app) (team capstone) | Customer segmentation and churn prediction | React, Node.js, Python, MongoDB |
-| [Yuliana Fresh Juice](https://github.com/Mongsky04/yfj_web) | Company profile website for a juice business | React, Vite, Tailwind CSS |
+| iNsight (team capstone) | Customer segmentation and churn prediction | React, Node.js, Python, MongoDB |
+| [Yuliana Fresh Juice](https://yulianajuice.com) | Company profile website for a juice business | React, Vite, Tailwind CSS |
 
 ## Get in touch
 
