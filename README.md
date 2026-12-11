@@ -25,4 +25,4 @@ I build web apps from front to back, and I like setting up how they get deployed
 
 ## Get in touch
 
-[LinkedIn](https://linkedin.com/in/muhamad-zaky-ramadhan-3b642929b)
+[LinkedIn](https://linkedin.com/in/muhamad-zaky-ramadhan-3b642929b) · [GitLab](https://gitlab.com/mongsky)
