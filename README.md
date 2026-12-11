@@ -19,6 +19,8 @@ I build web apps from front to back, and I like setting up how they get deployed
 | [Intern Attendance](https://github.com/Mongsky04/absensi-magang) | Selfie check-in/out, absence reports and an admin panel | React, Express, MongoDB |
 | iNsight (team capstone) | Customer segmentation and churn prediction | React, Node.js, Python, MongoDB |
 | [Yuliana Fresh Juice](https://yulianajuice.com) | Company profile website for a juice business | React, Vite, Tailwind CSS |
+| [Bisnis Laundry Digital](https://bisnislaundrydigital.com) | Product catalogue website for a laundry machine business | React, TypeScript, Tailwind CSS |
+| [Panakayu Archery](https://panakayuarchery.com) | Archery management system, where I maintain and fix features | Laravel, Alpine.js, Tailwind CSS |
 
 ## Get in touch
 
